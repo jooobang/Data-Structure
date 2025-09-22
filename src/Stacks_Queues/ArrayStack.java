@@ -1,3 +1,5 @@
+package Stacks_Queues;
+
 public class ArrayStack implements Stack {
     private char[] data;   // 스택 저장 배열
     private int top;       // 현재 스택의 맨 위 인덱스
@@ -20,7 +22,7 @@ public class ArrayStack implements Stack {
     @Override
     public char top() {
         if (isEmpty()) {
-            throw new RuntimeException("Stack is empty");
+            throw new RuntimeException("Stacks_Queues.Stack is empty");
         }
         return data[top];
     }
@@ -28,7 +30,7 @@ public class ArrayStack implements Stack {
     @Override
     public char push(char o) {
         if (top == data.length - 1) {
-            throw new RuntimeException("Stack Overflow");
+            throw new RuntimeException("Stacks_Queues.Stack Overflow");
         }
         data[++top] = o;
         return o;
@@ -37,7 +39,7 @@ public class ArrayStack implements Stack {
     @Override
     public char pop() {
         if (isEmpty()) {
-            throw new RuntimeException("Stack Underflow");
+            throw new RuntimeException("Stacks_Queues.Stack Underflow");
         }
         return data[top--];
     }

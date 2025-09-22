@@ -1,3 +1,5 @@
+package Stacks_Queues;
+
 public interface Queue {
     public int size();
     public boolean isEmpty();

@@ -1,3 +1,5 @@
+package Stacks_Queues;
+
 public class StackQueue implements Queue {
     private ArrayStack inStack;
     private ArrayStack outStack;
@@ -19,7 +21,7 @@ public class StackQueue implements Queue {
     @Override
     public char front() {
         if (isEmpty()) {
-            throw new RuntimeException("Queue is empty");
+            throw new RuntimeException("Stacks_Queues.Queue is empty");
         }
         if (outStack.isEmpty()) {
             while (!inStack.isEmpty()) {
@@ -37,7 +39,7 @@ public class StackQueue implements Queue {
     @Override
     public char dequeue() {
         if (isEmpty()) {
-            throw new RuntimeException("Queue is empty");
+            throw new RuntimeException("Stacks_Queues.Queue is empty");
         }
         if (outStack.isEmpty()) {
             while (!inStack.isEmpty()) {

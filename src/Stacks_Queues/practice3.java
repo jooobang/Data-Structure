@@ -1,3 +1,5 @@
+package Stacks_Queues;
+
 public class practice3 {
     public static void main(String[] args) {
         StackQueue queue = new StackQueue(100);

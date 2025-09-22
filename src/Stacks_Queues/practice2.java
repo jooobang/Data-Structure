@@ -1,3 +1,5 @@
+package Stacks_Queues;
+
 import java.util.Scanner;
 
 public class practice2 {
