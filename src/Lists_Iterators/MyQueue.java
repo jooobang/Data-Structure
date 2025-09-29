@@ -3,7 +3,7 @@ package Lists_Iterators;
 import java.util.NoSuchElementException;
 
 public class MyQueue {
-    private MyArrayList list;
+    private final MyArrayList list;
     public MyQueue() {
         list = new MyArrayList();
     }

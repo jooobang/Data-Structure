@@ -3,7 +3,7 @@ package Lists_Iterators;
 import java.util.EmptyStackException;
 
 public class MyStack {
-    private MyArrayList list;
+    private final MyArrayList list;
     public MyStack() {
         list = new MyArrayList();
     }
